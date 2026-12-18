@@ -1,18 +1,23 @@
 # My Codex Skills
 
-个人 Codex 技能集合，包含 7 项技能及其配套脚本、参考资料、模板和图片资源。
+个人 Codex 技能集合，包含 32 项技能及其配套脚本、参考资料、模板和图片资源。
+
+下表列出部分技能。
 
 | 目录 | 技能名称 | 用途 |
 | --- | --- | --- |
 | [anti-defensive-writing](anti-defensive-writing/SKILL.md) | anti-defensive-writing | 学术叙事与表达优化，减少防御性写作 |
 | [citation-management](citation-management/SKILL.md) | citation-management | 文献检索、引文核验、BibTeX 和参考文献格式管理 |
 | [gpt-image2-ppt-skills](gpt-image2-ppt-skills/SKILL.md) | gpt-image2-ppt | 使用图像生成制作 PPT，支持风格库和模板仿作 |
+| [lieflat-less-ai-tone](lieflat-less-ai-tone/SKILL.md) | lieflat-less-ai-tone | 检测中文成稿中的 AI 写作痕迹，确认修改范围后改写并复测 |
 | [literature-review](literature-review/SKILL.md) | literature-review | 系统性文献检索、筛选、评价与综述 |
 | [patent-drafting](patent-drafting/SKILL.md) | patent-drafting | 中文专利交底、权利要求、说明书与审查修改 |
 | [peer-review](peer-review/SKILL.md) | peer-review | 科研论文评审、实验设计检查与审稿回复支持 |
 | [scientific-writing](scientific-writing/SKILL.md) | scientific-writing | 中英文科研论文写作、修改及 LaTeX 内容组织 |
 
 科研类技能主要面向自动驾驶、智能交通、机器人与 AI 相关研究。
+
+[Lieflat Less AI Tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone/tree/fe77df00a27cf94428632ad449a4aecdcb83db41) 由 shiujan 创作，按 [CC BY-NC 4.0](lieflat-less-ai-tone/LICENSE) 许可原样收录，仅限非商业使用。
 
 ## 安装
 
