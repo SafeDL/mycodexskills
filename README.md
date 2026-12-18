@@ -1,6 +1,6 @@
 # My Codex Skills
 
-个人 Codex 技能集合，包含 33 项技能及其配套脚本、参考资料、模板和图片资源。
+个人 Codex 技能集合，包含 20 个可直接调用的技能和 1 个共享组件。使用 Nature 系列技能时，请同时保留 [nature-shared](nature-shared/) 目录。
 
 下表列出部分技能。
 
@@ -9,7 +9,6 @@
 | [anti-defensive-writing](anti-defensive-writing/SKILL.md) | anti-defensive-writing | 学术叙事与表达优化，减少防御性写作 |
 | [citation-management](citation-management/SKILL.md) | citation-management | 文献检索、引文核验、BibTeX 和参考文献格式管理 |
 | [codex-sci-ppt](codex-sci-ppt/SKILL.md) | codex-sci-ppt | 绘制科研示意图或重绘参考图，生成图形和文字可编辑的 PowerPoint 文件 |
-| [gpt-image2-ppt-skills](gpt-image2-ppt-skills/SKILL.md) | gpt-image2-ppt | 使用图像生成制作 PPT，支持风格库和模板仿作 |
 | [lieflat-less-ai-tone](lieflat-less-ai-tone/SKILL.md) | lieflat-less-ai-tone | 检测中文成稿中的 AI 写作痕迹，确认修改范围后改写并复测 |
 | [literature-review](literature-review/SKILL.md) | literature-review | 系统性文献检索、筛选、评价与综述 |
 | [patent-drafting](patent-drafting/SKILL.md) | patent-drafting | 中文专利交底、权利要求、说明书与审查修改 |
