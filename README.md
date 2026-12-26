@@ -1,6 +1,6 @@
 # My Codex Skills
 
-个人 Codex 技能集合，包含 21 个可直接调用的技能和 1 个共享组件。使用 Nature 系列技能时，请同时保留 [nature-shared](nature-shared/) 目录。
+个人 Codex 技能集合，包含 19 个可直接调用的技能和 1 个共享组件。使用 Nature 系列技能时，请同时保留 [nature-shared](nature-shared/) 目录。
 
 下表列出部分技能。
 
