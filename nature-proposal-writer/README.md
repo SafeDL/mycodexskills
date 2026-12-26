@@ -57,6 +57,6 @@
 
 ## 相关技能
 
-- `nature-writing`：Nature 风格手稿章节起草。
+- `scientific-writing`：Nature 风格手稿章节起草。
 - `nature-polishing`：英文稿件润色、重构和翻译。
 - `nsfc-proposal`：国家自然科学基金申请书的专项写作。

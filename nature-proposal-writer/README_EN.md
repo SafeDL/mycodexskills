@@ -57,6 +57,6 @@ See the [reference index and loading conditions](SKILL.md#reference-文件索引
 
 ## Related Skills
 
-- `nature-writing`: Nature-style manuscript-section drafting.
+- `scientific-writing`: Nature-style manuscript-section drafting.
 - `nature-polishing`: English manuscript polishing, restructuring, and translation.
 - `nsfc-proposal`: dedicated National Natural Science Foundation of China proposal writing.

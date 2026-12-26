@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Writing"
+  short_description: "Draft research papers and initial submission packages"
+  default_prompt: "Use $scientific-writing to write the requested section from my evidence for the target venue."

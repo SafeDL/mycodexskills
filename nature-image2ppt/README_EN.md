@@ -60,4 +60,3 @@
 
 - `nature-paper2ppt`: author a new research-presentation deck from paper content.
 - `nature-figure`: generate or redraw publication-quality scientific figures and schematics.
-- `nature-reader`: first build full reading material and figure-text alignment for a scanned paper.

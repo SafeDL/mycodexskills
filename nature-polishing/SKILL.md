@@ -1,9 +1,11 @@
 ---
 name: nature-polishing
-description: Polish, translate, or tighten existing academic prose while preserving facts, terminology, and evidence boundaries. Use for 论文润色、学术翻译、正文精简, or manuscript LaTeX layout fixes. Use nature-writing when the main task is drafting new sections or rebuilding the manuscript argument.
+description: Polish, translate, or tighten existing academic prose while preserving facts, terminology, and evidence boundaries. Use for 论文润色、学术翻译、正文精简, or manuscript LaTeX layout fixes. Use scientific-writing when the main task is drafting new sections or rebuilding the manuscript argument.
 ---
 
 # Nature-Style Academic Polishing — Router
+
+For defensive or self-weakening prose, apply the [writing checks](../anti-defensive-writing/SKILL.md). Keep evidence limits and material negative findings.
 
 ## Routing protocol
 
@@ -37,7 +39,7 @@ Do **not** read every fragment in `static/`. Load only what step 2 selected.
 
 ### 4. Polish using the loaded material
 
-Apply the loaded fragments in this priority order, matching the `paper type -> section job -> paragraph logic -> claim/evidence/boundary -> sentence polish` rule from `core/failure-modes.md`:
+Apply the loaded fragments in this priority order, matching the `paper type -> section job -> paragraph logic -> claim/evidence/boundary -> sentence polish` rule from `static/core/failure-modes.md`:
 
 1. Paper-type playbook (architecture, writing order).
 2. Section-specific job and failure modes.

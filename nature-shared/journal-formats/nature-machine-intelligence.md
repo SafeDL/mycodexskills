@@ -269,8 +269,8 @@ For code central to the conclusions:
   central to the paper
 
 Never invent a repository, DOI, licence, access condition or software version.
-Route repository and statement drafting to `nature-data` and statistical
-completeness to `nature-statistics`.
+Draft availability statements from confirmed repository and access details. Use
+`nature-statistics` for statistical completeness.
 
 ### Reporting and protocols
 

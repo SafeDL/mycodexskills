@@ -1,161 +1,46 @@
 ---
 name: peer-review
-description: Structured peer review for autonomous driving, intelligent transportation, robotics, AI safety, trajectory prediction, planning, adversarial scenario generation, and Chinese/English top-journal or top-conference manuscripts. Use when reviewing or revising papers for methodology, novelty, experiments, statistics, reproducibility, datasets, simulation validity, safety claims, reporting completeness, and reviewer-response strategy.
+description: >-
+  Review papers, excerpts, figures or experimental designs for novelty, validity, reproducibility and evidence. Use for 技术审查、投稿前自审、模拟审稿 in autonomous driving, embodied intelligence, robotics, AI and general science. Supports targeted checks, single reports and independent panels.
 ---
 
-# Peer Review for Autonomous Driving Research
+# Peer review
 
-Review manuscripts as a technically rigorous but constructive reviewer for autonomous driving, connected automated vehicles, intelligent transportation systems, robotics, and AI safety. Emphasize whether claims are supported by reproducible methods, credible datasets, appropriate baselines, valid risk metrics, and venue-appropriate positioning.
+Review the claims the supplied evidence can establish. Follow the requested language, scope and venue. Drafting author replies or revision letters belongs to `nature-response`. Give a review judgment, never an invented editorial decision.
 
-## Review Posture
+## Choose the scope
 
-- Lead with scientific validity, novelty, and reproducibility.
-- Separate fatal flaws from fixable presentation or completeness issues.
-- Be specific: cite sections, equations, figures, tables, datasets, metrics, and missing comparisons.
-- Match expectations to the target venue: transportation journals value domain realism and safety interpretation; AI/robotics conferences value methodological novelty, ablations, and benchmark strength.
-- For Chinese manuscripts, evaluate both academic rigor and compliance with Chinese journal style, terminology, GB/T 7714 references, and Chinese abstract/keyword quality.
-- Do not request unnecessary experiments that exceed the manuscript scope unless they are essential to validate the central claim.
+| User intent | Action and output |
+| --- | --- |
+| Check a specific formula, table, paragraph or concern | **Focused**. Answer that question directly. Show the evidence or calculation, its impact and the smallest adequate correction. No full review template. |
+| Review a paper, submission or substantial section | **Technical**. Default to one report. State what was assessable, the contribution, supported strengths, prioritized concerns and a bounded recommendation. Use the requested journal or conference criteria. |
+| Explicitly asks for independent reviewers, multiple reports, or a panel | **Panel**. Use the requested number, otherwise three. Follow the isolation procedure below. An individual reviewer assigned to this panel writes only their own report. |
 
-## Review Workflow
+A Nature target selects criteria, not the number of reviewers. A request for several perspectives can be met in one report unless separate reports were requested. Use [manifest.yaml](manifest.yaml) for conditional references. Load only relevant files.
 
-### 1. Triage the Manuscript
+## Review the claim
 
-Identify:
+1. Locate the central claim, setting, experimental unit, comparator, outcomes and scope of generalization. Mark unavailable information as unassessable. Do not invent experiments, controls, prior art, author motives, numerical results or locations. For a partial manuscript, distinguish material outside the excerpt from a demonstrated omission.
+2. For driving, robotics, embodied intelligence or AI, apply the relevant [evidence checks](../nature-shared/core/research-evidence.md). Read [technical review](references/technical-review.md) for domain-specific questions, comparisons and venue fit. For other domains select relevant [domain checks](references/domain-specific-review-gates.md). Use the supplied rubric when provided. Only for flagship Nature or an explicit Nature-style assessment, use [source basis](references/source-basis.md), [criteria](<references/editorial criteria and processes.md>) and [review axes](references/review-axes.md).
+3. Compare the proposed advance to the closest method or control actually documented. Assess data separation, plausible alternatives, reproducibility, budget fairness and whether the evidence distinguishes the proposed mechanism. Check study-specific [reporting standards](references/reporting_standards.md) when applicable. Use [common issues](references/common_issues.md) for deeper diagnosis. Search or check citations through `citation-management` when a literature comparison requires verification. Keep supplied facts separate from external evidence.
+4. Recompute feasible arithmetic and check ordering, intervals, metrics, paired denominators and caption claims. Use [consistency checks](../nature-shared/core/consistency-sweep.md) for cross-document drift or `nature-statistics` for a dedicated statistical audit. In a panel, reserve the separate editorial audit for after the independent reports. Never turn a manuscript review into a new experiment without a request.
+5. For substantial reviews use [technical coverage](references/technical-concern-taxonomy.md) to catch omissions. Apply the target venue's criteria. A checklist item alone does not establish a defect.
 
-- Research task: trajectory prediction, behavior modeling, motion planning, decision-making, scenario generation, simulation, perception, evaluation, risk assessment, or V2X/CAV control.
-- Claimed contribution: theory, model architecture, dataset, metric, system, empirical benchmark, safety validation framework, or application study.
-- Target venue and audience: IEEE/Elsevier transportation journal, robotics venue, AI/CV venue, Chinese top journal, or interdisciplinary journal.
-- Main evidence: experiments, simulations, real-world data, case studies, proofs, ablations, or user/human-factor studies.
+## Make each finding actionable
 
-Output a concise summary of the paper's claim and your overall recommendation before detailed comments.
+Give each substantive finding a stable ID, the disputed claim (`claim_pointer`), its source (`evidence_pointer`), the consequence and a resolution test. Quote an equation or table row when no page is available. Use supplied labels or say the location is unknown.
 
-### 2. Novelty and Literature Positioning
+- **Major Concerns** affect validity, attribution, novelty, generalization or reproducibility. Mark `Blocking Yes` only if the central case cannot stand as written and explain why. Otherwise mark `Blocking No`. A narrower claim or reanalysis of existing evidence may resolve the concern.
+- **Minor Comments** cover localized improvements in presentation or reporting. Minor Comments are never blocking. Do not impose a concern quota.
+- Prioritize confirmed issues over questions. Distinguish inconsistency, ambiguity and missing evidence. Request an experiment only when a specific comparison is essential and the provided evidence cannot settle it.
+- Avoid em dashes, en dashes, and colons as habitual sentence connectors. Do not use dash punctuation or colons to dramatize criticism. Preserve exact identifiers, source quotations and formulas.
 
-Check whether the work clearly differs from:
+## Independent panel only
 
-- Trajectory prediction and interaction modeling: Social LSTM/GAN, graph neural networks, attention/transformers, diffusion/generative predictors, multimodal prediction, map-aware prediction.
-- Planning and decision-making: rule-based planning, optimization, MPC, POMDP/RL, risk-aware planning, safety constraints, RSS/CBF approaches.
-- Scenario generation and testing: falsification, adversarial testing, critical scenario mining, simulation-based validation, CARLA/SUMO/Scenic/CommonRoad workflows.
-- Risk and safety: TTC, PET, DRAC, surrogate safety measures, collision probability, CVaR, EVT, SOTIF, ISO 26262, ISO 21448, UL 4600.
-- Datasets and benchmarks: NGSIM, highD, inD, INTERACTION, Argoverse, nuScenes, Waymo, Lyft, KITTI, CommonRoad, OpenDD, exiD.
+Use [reviewer workflow](references/reviewer-workflow.md), [role boundaries](references/role-boundaries.md) and [panel format](references/report-structure.md). Agree on a common immutable packet of sources, rubric and scope. Choose emphasis briefs in advance. Never supply an interpretation, a suspected issue or a shared concern ledger.
 
-Flag missing comparisons to recent top-venue papers if the manuscript claims state-of-the-art or broad novelty.
+Run each reviewer in a genuinely separate context when supported and authorized. Do not let one reviewer read or anticipate another report. If isolation is unavailable, disclose that limit and offer a single assessment or clearly labelled non-independent perspectives. Do not claim mutual blindness within a shared context.
 
-### 3. Methodological Rigor
+Freeze each individual report before comparing findings. Run the [forensic consistency audit](references/forensic-consistency-audit.md) separately after freezing. Distinguish a confirmed internal error from an aggregation ambiguity, provenance gap or suspected duplication. Never feed audit findings back into reviewer contexts or rewrite individual reports to vary their conclusions.
 
-Evaluate whether the method is technically sound:
-
-- Problem formulation: variables, assumptions, constraints, uncertainty, and interaction structure are explicit.
-- Model design: architecture choices are justified rather than decorative.
-- Risk formulation: EVT, CVaR, collision probability, surrogate safety metrics, or adversarial objectives are mathematically consistent.
-- Scenario generation: generated scenarios are plausible, diverse, safety-critical, and not merely out-of-distribution artifacts.
-- Simulation validity: simulator settings, traffic models, map sources, sensor assumptions, and agent behaviors are disclosed.
-- Statistical analysis: significance, confidence intervals, variance across seeds, and effect sizes are reported where appropriate.
-- Robustness: sensitivity to random seeds, hyperparameters, dataset splits, map regions, traffic density, and rare events is considered.
-
-### 4. Experimental Design
-
-Require experiments that match the central claim:
-
-- Baselines: include classical, domain-specific, and recent deep-learning baselines.
-- Ablations: isolate each major component, loss term, risk module, or data augmentation step.
-- Metrics: use task-appropriate metrics, such as ADE/FDE/MR/minADE/minFDE for prediction; collision rate, comfort, progress, rule violations, TTC/PET/DRAC, and intervention rate for planning/safety.
-- Dataset splits: prevent scene leakage, agent leakage, route leakage, or map-region leakage.
-- Rare-event evaluation: report tail performance when claims involve extreme risk or safety-critical scenarios.
-- Generalization: evaluate cross-dataset, cross-map, unseen scenario, or sim-to-real transfer when claimed.
-- Efficiency: report runtime, model size, inference latency, and hardware if deployment relevance is claimed.
-
-### 5. Reproducibility and Transparency
-
-Check:
-
-- Code, trained models, dataset preprocessing, and configuration files are available or sufficiently specified.
-- Random seeds, training details, software versions, hardware, and simulator versions are documented.
-- Data licenses and ethical/privacy constraints are handled correctly.
-- Generated scenarios or benchmark splits are released when central to the contribution.
-- LaTeX equations, algorithms, and pseudocode are consistent with the implementation described.
-
-### 6. Safety and Ethics
-
-For safety-related claims, verify:
-
-- The paper distinguishes empirical improvement from certified safety.
-- The operational design domain is explicit.
-- Failure cases are discussed, especially for rare events and long-tail traffic interactions.
-- Human driver data, video, or location data are anonymized and license-compliant.
-- Claims about real-world deployment, accident reduction, or regulatory compliance are not overstated.
-
-### 7. Writing, Figures, and Tables
-
-Assess:
-
-- The title and abstract state the actual task, method, and evidence without hype.
-- Contributions are concrete and defensible.
-- Figures explain architecture, pipeline, scenario generation, risk model, and qualitative cases clearly.
-- Tables include strong baselines, standard deviations or confidence intervals when needed, and clear best/second-best marking.
-- Chinese and English terminology is consistent, especially for autonomous driving terms such as trajectory prediction, adversarial scenario, surrogate safety measure, connected automated vehicle, and operational design domain.
-
-## Review Report Format
-
-Use this structure unless the venue requires another format:
-
-1. Summary and recommendation.
-2. Strengths.
-3. Major concerns, ordered by importance.
-4. Minor comments.
-5. Questions for authors.
-6. Required experiments or revisions, only when justified.
-
-For each major concern:
-
-- State the issue.
-- Explain why it affects validity, novelty, or interpretation.
-- Give an actionable revision path.
-- Indicate whether it is essential for acceptance.
-
-## Severity Guide
-
-Critical issues:
-
-- Central claim unsupported by experiments or theory.
-- Baselines are missing or clearly unfair.
-- Dataset leakage or invalid evaluation split.
-- Safety certification or real-world deployment claims are overstated.
-- Method cannot be reproduced from the paper and no code/details are available.
-
-Major issues:
-
-- Weak ablations for claimed components.
-- No uncertainty or variance reporting for stochastic training/evaluation.
-- Limited comparison to recent top-venue work.
-- Inadequate rare-event or tail-risk evaluation.
-- Unclear assumptions about maps, agents, sensors, traffic rules, or ODD.
-
-Minor issues:
-
-- Terminology inconsistency.
-- Incomplete figure captions.
-- Missing dataset citation or simulator version.
-- Awkward English or Chinese phrasing.
-- Citation style or bibliography formatting problems.
-
-## Revision and Reviewer-Response Support
-
-When helping authors revise:
-
-- Convert reviewer concerns into a response matrix.
-- Propose minimal experiments that directly answer each concern.
-- Draft polite, evidence-based responses in English or Chinese.
-- Keep claims aligned with the revised evidence.
-- Update abstract, contribution statements, limitations, and conclusion after major experimental changes.
-
-## Final Checklist
-
-Before finalizing a review, confirm:
-
-- The recommendation follows from the listed evidence.
-- Major comments focus on validity, novelty, reproducibility, or safety.
-- Baseline, dataset, metric, and ablation concerns are explicit.
-- Safety and risk claims are checked against actual evidence.
-- Chinese/English writing and venue fit are considered when relevant.
-- Feedback is constructive, specific, and proportionate to the paper type.
+Write the synthesis last, not shown to reviewers. Identify consensus only for issues independently raised by at least two reviewers. Preserve consequential dissent and separate editorial audit findings. Apply the [panel QA checklist](references/qa-checklist.md) before delivery.

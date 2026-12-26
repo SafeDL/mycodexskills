@@ -49,10 +49,10 @@
 
 - The skill does not add results, mechanisms, statistical significance, or citations not provided by the author.
 - It does not exaggerate novelty, causality, or generality to sound more like Nature.
-- For building a manuscript section from scratch, use `nature-writing` first.
+- For building a manuscript section from scratch, use `scientific-writing` first.
 
 ## Related Skills
 
-- `nature-writing`: section-level drafting and argument rebuilding.
+- `scientific-writing`: section-level drafting and argument rebuilding.
 - `nature-response`: reviewer response and cover-letter language.
 - `nature-statistics`: statistical text, figure legends, and statistical reviewer responses.

@@ -1,0 +1,20 @@
+name: citation-management
+version: 2.0.0
+description: Focused discovery, bibliographic verification and BibTeX maintenance.
+always_load: []
+references:
+  on_demand:
+    - condition: source selection and domain-specific searches
+      path: references/research-search.md
+    - condition: field-level verification, batch audit or correction report
+      path: references/citation_validation.md
+    - condition: name order, online-first dates, page drift or DOI mismatch
+      path: references/common-patterns.md
+    - condition: BibTeX style and examples
+      path: references/bibtex_formatting.md
+    - condition: DOI, arXiv or PMID lookup and metadata extraction
+      path: references/metadata_extraction.md
+    - condition: Google Scholar discovery
+      path: references/google_scholar_search.md
+    - condition: biomedical and human factors sources
+      path: references/pubmed_search.md

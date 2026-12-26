@@ -49,11 +49,11 @@
 - It does not rebuke reviewers with "we already stated this". It answers directly, clarifies the presentation, and identifies the revised location.
 - It does not turn the main text into a pre-emptive reviewer response or keep appending non-central robustness and recursive reconciliation prose to Results.
 - Information that needs author confirmation is marked in Chinese rather than written as fact.
-- For pre-submission simulated review, use `nature-reviewer`.
+- For pre-submission simulated review, use `peer-review`.
 
 ## Related Skills
 
-- `nature-reviewer`: simulate reviewer comments before submission.
+- `peer-review`: simulate reviewer comments before submission.
 - `nature-polishing`: polish reviewer-response and cover-letter English.
 - `nature-statistics`: handle statistical reviewer comments.
-- `nature-ref-verifier`: verify reference-error comments.
+- `citation-management`: verify reference-error comments.

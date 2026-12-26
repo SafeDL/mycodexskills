@@ -1,0 +1,4 @@
+interface:
+  display_name: "Peer Review"
+  short_description: "Check a claim or review a paper against its evidence"
+  default_prompt: "Use $peer-review to assess the main claims and identify the evidence needed for each material concern."

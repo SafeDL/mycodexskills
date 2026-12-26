@@ -1,0 +1,4 @@
+interface:
+  display_name: "Citation Management"
+  short_description: "Find papers, check reference fields and manage BibTeX"
+  default_prompt: "Use $citation-management to verify these references and flag conflicting or unresolved fields."

@@ -49,10 +49,10 @@
 
 - 不会替作者新增结果、机制、统计意义或未给出的引用。
 - 不会为了更像 Nature 而夸大 novelty、causality 或 generality。
-- 如果需要从零搭建论文章节，优先使用 `nature-writing`。
+- 如果需要从零搭建论文章节，优先使用 `scientific-writing`。
 
 ## 相关技能
 
-- `nature-writing`：章节级起草和论证重建。
+- `scientific-writing`：章节级起草和论证重建。
 - `nature-response`：返修回复信和 cover letter 语言。
 - `nature-statistics`：统计文本、图注和审稿统计回复。

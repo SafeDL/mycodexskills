@@ -4,10 +4,12 @@ description: >-
   Draft, audit, or revise responses to peer review, revision cover letters, and
   marked-manuscript or LaTeX revision packages. Use for 审稿意见回复、逐点回复、返修信、
   rebuttals and edits to existing response drafts. Initial-submission materials
-  belong to nature-writing; simulated peer review belongs to nature-reviewer.
+  belong to scientific-writing; simulated peer review belongs to peer-review.
 ---
 
 # Nature Reviewer Response — Router
+
+For defensive replies, apply the [writing checks](../anti-defensive-writing/SKILL.md) while preserving the reviewer’s question, evidence, actual revision status and any justified disagreement.
 
 ## Routing protocol
 
@@ -22,7 +24,7 @@ Read [manifest.yaml](manifest.yaml). Then read every file listed under `always_l
 
 ### 2. No content axis — identify mode and language inline
 
-Unlike nature-writing or nature-figure, nature-response has no fragment axis. Its variation is identified at runtime, not by loading different content bodies:
+Unlike scientific-writing or nature-figure, nature-response has no fragment axis. Its variation is identified at runtime, not by loading different content bodies:
 
 - **task mode** — `draft` / `audit` / `revise` / `triage-only` / `cover-letter` / `revision-package` / `latex-template` / `appeal-like`.
 - **decision type** — minor revision, major revision, revise-and-resubmit, transfer after review, or unclear.
@@ -42,7 +44,7 @@ requested. Apply the package workflow below only to the parts needed for the req
 
 ### 3. Run the workflow
 
-Follow the workflow in `core/workflow.md`: if the user pasted a journal email, first parse manuscript metadata, decision type, editor instructions, reviewer reports, required files, deadlines, and reviewer-visibility rules from the email; identify mode and pass the decision-type gate; apply the Major- or Minor-Revision strategy without downgrading the severity of individual comments; extract editor instructions (IDs `E.1`) then reviewer comments (`R1.1`, `R2.1`) when present; classify each item by response action and independently verified work status; build an internal/editor master strategy and tracker; draft a standalone privacy-filtered response for each mutually blind reviewer; when a reviewer missed material already present in the manuscript, treat that as a clarity signal and revise the presentation instead of replying that the point was already stated; draft a revision cover letter when required; map every claimed change to a manuscript location or explicit placeholder; mark changed manuscript text in red on a backed-up copy when editing; format quoted revised manuscript text in the response letter in italics; flag missing author input; run QA; and derive package readiness from the per-item statuses and blocking state.
+Follow the workflow in `static/core/workflow.md`: if the user pasted a journal email, first parse manuscript metadata, decision type, editor instructions, reviewer reports, required files, deadlines, and reviewer-visibility rules from the email; identify mode and pass the decision-type gate; apply the Major- or Minor-Revision strategy without downgrading the severity of individual comments; extract editor instructions (IDs `E.1`) then reviewer comments (`R1.1`, `R2.1`) when present; classify each item by response action and independently verified work status; build an internal/editor master strategy and tracker; draft a standalone privacy-filtered response for each mutually blind reviewer; when a reviewer missed material already present in the manuscript, treat that as a clarity signal and revise the presentation instead of replying that the point was already stated; draft a revision cover letter when required; map every claimed change to a manuscript location or explicit placeholder; mark changed manuscript text in red on a backed-up copy when editing; format quoted revised manuscript text in the response letter in italics; flag missing author input; run QA; and derive package readiness from the per-item statuses and blocking state.
 
 Whenever a response proposes or performs a manuscript main-text edit, also load
 `../nature-shared/core/main-text-discipline.md`. Answer the reviewer completely

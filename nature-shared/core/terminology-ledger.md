@@ -24,18 +24,20 @@ recurring domain term into a ledger before editing any prose:
 For each term, record its canonical form, its first-use expansion (for
 abbreviations), and any variants already present in the source.
 
-## 2. Present the ledger to the user
+## 2. Report material terminology decisions
 
-Show a compact table before or alongside the first output:
+Keep the ledger internal for routine drafts, focused edits and prose-only requests.
+Show a compact table when the user asks for it or when a naming collision needs
+a decision that affects the scientific meaning.
 
 | Canonical term | First-use definition | Variants seen in source | Decision |
 |---|---|---|---|
 | scRNA-seq | single-cell RNA sequencing (scRNA-seq) | "single cell RNA-seq", "scRNAseq" | spell out once, then use "scRNA-seq" |
 
-Flag every collision explicitly: the same concept under different names, or one
+Check for collisions: the same concept under different names, or one
 name reused for two different concepts. Ask the user to confirm the canonical
 choice only when the decision is genuinely ambiguous or domain-sensitive.
-Otherwise adopt the form the source uses most often and state that choice.
+Otherwise adopt the form the source uses most often within the requested scope.
 
 ## 3. Lock and enforce
 
@@ -48,8 +50,8 @@ Once set, the ledger is fixed for the whole job:
 - Keep units, symbols, and notation identical across every section.
 - When drafting or polishing a later section, reference the ledger built from
   the earlier sections instead of re-deciding term by term.
-- If the user later renames a term, change every occurrence in the manuscript,
-  not just the current passage, and update the ledger.
+- If the user later renames a term, update the ledger and change all occurrences within
+  the authorized scope. Flag remaining inconsistencies outside it.
 
 ## 4. Do not invent terms
 

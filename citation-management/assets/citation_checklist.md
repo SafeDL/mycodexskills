@@ -97,7 +97,7 @@ python scripts/validate_citations.py clean_references.bib \
 
 **What this does**:
 - Checks required fields
-- Verifies DOIs resolve
+- Compares available metadata for DOI records with Crossref
 - Detects duplicates
 - Validates syntax
 - Generates detailed report
@@ -371,7 +371,7 @@ python scripts/format_bibtex.py references.bib \
 **Recommended**:
 1. Format, deduplicate, and sort
 2. Validate with `--check-dois`
-3. Fix all errors and warnings
+3. Review discrepancies against the authoritative source before making corrections
 4. Manually verify top citations
 5. Re-validate after fixes
 

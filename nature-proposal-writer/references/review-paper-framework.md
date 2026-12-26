@@ -27,7 +27,7 @@ Search multiple independent source classes:
 | Scholarly databases and publisher search | Expand beyond the local collection |
 | Full text | Verify methods, evidence, limitations, figures, and exact claims |
 
-When available, route broad discovery and citation verification through `nature-academic-search`, and lawful full-text retrieval through `nature-downloader`. Run independent source searches in parallel when permitted, then deduplicate by DOI, title, and study identity.
+Use `citation-management` for reference discovery and verification. Retrieve full text from authorized libraries or open sources. Run independent source searches in parallel when permitted, then deduplicate by DOI, title, and study identity.
 
 Record every included source with a stable identifier and the specific review question it supports. Do not treat search-result snippets as evidence.
 

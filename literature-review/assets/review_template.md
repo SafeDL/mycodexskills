@@ -51,13 +51,14 @@
 
 ### 2.2 Search Strategy
 
-**Databases:** [PubMed, Scopus, Web of Science, bioRxiv, etc.]  
-**Supplementary:** [Citation chaining, grey literature, trial registries]
+**Databases** [Sources actually searched, such as IEEE Xplore, ACM DL, proceedings, CNKI or Web of Science]
+**Supplementary searches** [Citation chaining, preprints, comparator benchmarks]
 
-**Search String Example:**
+Example query to adapt and record for each source
+
 ```
-("CRISPR"[Title/Abstract] OR "Cas9"[Title/Abstract]) AND 
-("disease"[MeSH Terms]) AND ("2015/01/01"[Date] : "2024/12/31"[Date])
+("robot manipulation" OR "vision-language-action") AND
+("unseen objects" OR "task generalization")
 ```
 
 **Dates:** [YYYY-MM-DD to YYYY-MM-DD] | **Executed:** [Date]  
@@ -105,7 +106,7 @@ Title/abstract screened: n=[Y] → Full-text assessed: n=[Z] → Included: n=[N]
 **Method:** [Standardized form (Appendix E); pilot-tested on n studies]  
 **Extractors:** [n independent] | **Verification:** [Double-checked]
 
-**Items:** Study ID, design, population, interventions/exposures, outcomes, statistics, funding, COI, bias domains
+**Items** [Study ID, task, dataset, split, method, comparator, budget, evaluation unit, outcomes, uncertainty, funding and conflicts, validity concerns]
 
 **Missing data:** [Author contact protocol]
 
@@ -285,12 +286,12 @@ Vancouver: Author AA, Author BB. Title. J Abbrev. Year;volume(issue):pages. doi:
 
 ### Appendix A: Search Strings
 
-**PubMed** (Date: YYYY-MM-DD; Results: n)
+**[Source name]** [Date and number of records]
 ```
 [Complete search string with operators and MeSH terms]
 ```
 
-[Repeat for each database: Scopus, Web of Science, bioRxiv, etc.]
+[Repeat for each database searched.]
 
 ### Appendix B: PRISMA Checklist
 
@@ -368,7 +369,7 @@ FUNDING/COI: _____
 **Version:** [1.0] | **Last updated:** [Date]
 
 **Quality checks:**
-- [ ] Citations verified with verify_citations.py
+- [ ] Citation identity, version and claim support verified against source records
 - [ ] PRISMA checklist completed
 - [ ] Search reproducible
 - [ ] Independent data verification
@@ -378,6 +379,8 @@ FUNDING/COI: _____
 ---
 
 ## Usage Notes
+
+Select sections appropriate to the actual protocol. Retain only completed analyses and applicable reporting frameworks. Omit inapplicable clinical, registration or pooling fields from engineering reviews.
 
 **Review type adaptations:**
 - Systematic Review: Use all sections

@@ -5,6 +5,8 @@ description: Draft and review patent materials, especially Chinese technical dis
 
 # Patent Drafting
 
+When revising defensive, repetitive or self-weakening passages, apply the relevant [writing checks](../anti-defensive-writing/SKILL.md). Preserve evidence limits, required disclosures and any legally significant wording.
+
 ## Operating Rules
 
 - Treat outputs as drafting assistance, not legal advice. Recommend review by a qualified patent attorney or patent agent before filing or responding to official actions.

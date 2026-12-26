@@ -54,7 +54,7 @@ Check that the submitted manuscript states:
   defined, justified and handled analytically when they are used
 - safeguards for vulnerable groups, privacy and sensitive data
 
-Route controlled-access data wording to `nature-data`.
+Describe access conditions using the supplied licence, custodian and request procedure. Flag missing access information.
 
 ## 4. Animal research
 

@@ -1,6 +1,6 @@
 ---
 name: researchwrite
-description: "Compose, revise, or audit research proposals, opening reports, and research plans from supporting evidence. Use for 研究计划、开题报告、科研项目申请书. Invoked as researchwrite for compatibility; use nature-writing for general manuscript sections."
+description: "Compose, revise, or audit research proposals, opening reports, and research plans from supporting evidence. Use for 研究计划、开题报告、科研项目申请书. Invoked as researchwrite for compatibility; use scientific-writing for general manuscript sections."
 license: MIT
 metadata:
   hermes:
@@ -15,6 +15,8 @@ metadata:
 `researchwrite` 是为兼容既有安装保留的触发名称，仓库目录名仍为
 `nature-proposal-writer`。不要在没有迁移方案时修改 frontmatter 名称。需要初始化模板、
 按条件加载参考资料或执行导出脚本时，先读取 `manifest.yaml`，只加载与当前条件匹配的路径。
+
+修改自我弱化或反复解释的段落时，按需使用[减少防御性写作的规则](../anti-defensive-writing/SKILL.md)，保留研究假设、预期结果与已有证据之间的区别。
 
 ## 核心原则
 

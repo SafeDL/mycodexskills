@@ -49,11 +49,11 @@
 - 不会用“我们已经在文章中说明”责备审稿人，而会直接回答、进一步澄清并标明修改后的具体位置。
 - 不会把主文写成预防性 reviewer response，也不会把非核心稳健性和解释性递归不断追加到 Results。
 - 对需要作者确认的信息会用中文标记，而不是直接写成事实。
-- 如果任务是模拟投稿前审稿意见，优先使用 `nature-reviewer`。
+- 如果任务是模拟投稿前审稿意见，优先使用 `peer-review`。
 
 ## 相关技能
 
-- `nature-reviewer`：投稿前模拟审稿人意见。
+- `peer-review`：投稿前模拟审稿人意见。
 - `nature-polishing`：回复信和 cover letter 的英文语气打磨。
 - `nature-statistics`：处理统计相关审稿意见。
-- `nature-ref-verifier`：核查参考文献错误类意见。
+- `citation-management`：核查参考文献错误类意见。

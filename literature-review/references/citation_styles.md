@@ -2,6 +2,8 @@
 
 This document provides detailed guidelines for formatting citations in academic styles commonly used in literature reviews, including GB/T 7714 and IEEE formats for Chinese and English autonomous-driving research manuscripts.
 
+Examples illustrate formatting only. Confirm the target style and verify each actual source independently.
+
 ## APA Style (7th Edition)
 
 ### Journal Articles
@@ -216,7 +218,7 @@ IEEE references are numbered in the order they first appear in the manuscript. U
 
 ## DOI Best Practices
 
-1. **Always verify DOIs**: Use the verify_citations.py script to check all DOIs
+1. Check DOI targets and publication records through `citation-management`. The optional `verify_citations.py` only retrieves candidate metadata.
 2. **Format as URLs**: https://doi.org/10.xxxx/yyyy (preferred over doi:10.xxxx/yyyy)
 3. **No period after DOI**: DOI should be the last element without trailing punctuation
 4. **Resolve redirects**: Check that DOIs resolve to the correct article

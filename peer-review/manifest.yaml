@@ -1,0 +1,36 @@
+name: peer-review
+version: 2.0.0
+description: Focused checks, single technical reports and independent review panels.
+always_load: []
+references:
+  on_demand:
+    - condition: driving, embodied intelligence, robotics or AI research
+      path: ../nature-shared/core/research-evidence.md
+    - condition: technical review, target audience, experimental controls or simulation validity
+      path: references/technical-review.md
+    - condition: only for flagship Nature or an explicitly requested Nature-style evaluation
+      path: references/editorial criteria and processes.md
+    - condition: Nature criteria and provenance
+      path: references/source-basis.md
+    - condition: Nature assessment axes
+      path: references/review-axes.md
+    - condition: study-specific reporting standards
+      path: references/reporting_standards.md
+    - condition: detailed issue diagnosis
+      path: references/common_issues.md
+    - condition: substantial review and severity calibration
+      path: references/technical-concern-taxonomy.md
+    - condition: coverage for disciplines beyond autonomous systems and AI
+      path: references/domain-specific-review-gates.md
+    - condition: independent panel only
+      path: references/reviewer-workflow.md
+    - condition: independent panel report and synthesis format
+      path: references/report-structure.md
+    - condition: independent reviewer roles
+      path: references/role-boundaries.md
+    - condition: final panel QA
+      path: references/qa-checklist.md
+    - condition: editorial numerical audit after panel reports are frozen
+      path: references/forensic-consistency-audit.md
+    - condition: manuscript consistency, statistics, table and caption alignment
+      path: ../nature-shared/core/consistency-sweep.md

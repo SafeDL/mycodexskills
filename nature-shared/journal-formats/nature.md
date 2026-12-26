@@ -261,8 +261,7 @@ contact the handling editor rather than silently converting or omitting it.
   algorithms, a separate Code Availability statement
 - make supporting data and central code available to editors and referees when
   requested
-- route exact repository, accession, restriction and materials checks to
-  `nature-data`
+- verify repository, accession, restrictions and materials against the supplied records
 - route Nature's exact statistical checklist to `nature-statistics`
 - require a completed reporting summary for life sciences, behavioural and
   social sciences, and ecology, evolution and environmental sciences

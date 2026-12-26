@@ -5,7 +5,7 @@ description: >
   decide which fragments to load for a given polishing request.
 
 always_load:
-  # Shared layer — common to nature-polishing and nature-writing
+  # Shared layer — common to nature-polishing and scientific-writing
   - ../nature-shared/core/reader-workflow.md
   - ../nature-shared/core/paper-type-taxonomy.md
   - ../nature-shared/core/ethics.md

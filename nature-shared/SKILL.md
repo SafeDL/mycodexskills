@@ -1,11 +1,13 @@
 ---
 name: nature-shared
-description: Internal shared-reference support package for installed Nature Skills, including nature-writing, nature-polishing, nature-response, nature-reader, and nature-paper2ppt. Do not invoke it as a standalone user workflow. Load only the specific core or journal-format file requested by another Nature skill.
+description: Internal shared-reference support package for installed research skills including scientific-writing and peer-review. Do not invoke it as a standalone user workflow. Load only the specific core or journal-format file requested by another skill.
 ---
 
 # Nature Shared References
 
-Use this package only as a dependency of another installed Nature skill.
+Use this package only as a dependency of another installed skill.
+
+- For driving, embodied intelligence and AI claims, use `core/research-evidence.md` for the applicable checks.
 
 - Load the exact referenced file; do not preload the whole package.
 - Treat `core/` and `journal-formats/` as shared definitions, not standalone workflows.
